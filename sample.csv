@@ -1,0 +1,6 @@
+hostname,installed_ram_gb,avg_used_gb,peak_used_gb,free_slots
+WS-101,8,5.2,7.6,0
+WS-102,16,6.1,12.0,2
+WS-103,8,3.0,4.1,1
+WS-104,32,20.5,29.9,0
+WS-105,16,11.0,14.9,1
